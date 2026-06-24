@@ -3,24 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BarkCrave — All-Natural Dog Treats</title>
+  <title>BarkCrave — All-Natural Dog Treats Your Pup Will Crave</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <h1>BarkCrave 🐾</h1>
-    <p>Human-grade, all-natural treats your dog will actually crave.</p>
+  <!-- Announcement bar -->
+  <div class="announce">🚚 Free shipping on orders over $35 — happy tails guaranteed</div>
+
+  <!-- Sticky nav -->
+  <header class="nav">
+    <a class="brand" href="#">
+      <span class="brand-mark">🐾</span> BarkCrave
+    </a>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#why">Why BarkCrave</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-btn" id="cart-btn" aria-label="Cart">
+      🛒 <span class="cart-count" id="cart-count">0</span>
+    </button>
   </header>
 
-  <main>
-    <h2>Our Treats</h2>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Human-grade · Vet-approved</span>
+      <h1>Treats your dog will actually crave.</h1>
+      <p>Small-batch, all-natural snacks made with real ingredients you can pronounce. No fillers, no nonsense — just tail wags.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#shop">Shop treats</a>
+        <a class="btn btn-ghost" href="#why">How it works</a>
+      </div>
+      <div class="hero-trust">
+        <span>★★★★★</span> 4.8/5 from 1,200+ happy dogs
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-blob"></div>
+      <div class="hero-dog">🐕</div>
+    </div>
+  </section>
+
+  <!-- Benefits strip -->
+  <section class="benefits" id="why">
+    <div class="benefit"><span>🌿</span><h3>All-natural</h3><p>Human-grade ingredients, nothing artificial.</p></div>
+    <div class="benefit"><span>🩺</span><h3>Vet-approved</h3><p>Formulated with veterinary nutritionists.</p></div>
+    <div class="benefit"><span>📦</span><h3>Fresh & fast</h3><p>Baked weekly, shipped to your door.</p></div>
+    <div class="benefit"><span>💸</span><h3>Money-back</h3><p>Pup not obsessed? Full refund.</p></div>
+  </section>
+
+  <!-- Product grid -->
+  <main id="shop">
+    <div class="section-head">
+      <h2>Our treats</h2>
+      <p>Loved by dogs. Trusted by humans.</p>
+    </div>
     <div id="product-grid" class="grid">
       <p id="loading">Fetching treats…</p>
     </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 BarkCrave. Made with love (and peanut butter).</p>
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <h2>What pet parents say</h2>
+    <div class="review-grid">
+      <blockquote><p>"My picky beagle inhales the salmon bones. Coat's never looked better."</p><cite>— Dana &amp; Biscuit</cite></blockquote>
+      <blockquote><p>"Finally a treat with one ingredient. The sweet potato chews are a staple now."</p><cite>— Marcus &amp; Olive</cite></blockquote>
+      <blockquote><p>"Training got 10x easier with the peanut butter bites. Worth every penny."</p><cite>— Priya &amp; Mochi</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="faq">
+    <div class="footer-cols">
+      <div>
+        <div class="brand brand-footer"><span class="brand-mark">🐾</span> BarkCrave</div>
+        <p class="muted">Small-batch dog treats, made with love (and peanut butter) since 2026.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#shop">All treats</a><a href="#shop">Bestsellers</a><a href="#shop">Grain-free</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#why">Our story</a><a href="#reviews">Reviews</a><a href="#faq">Contact</a>
+      </div>
+      <div class="newsletter">
+        <h4>Join the pack</h4>
+        <p class="muted">10% off your first order.</p>
+        <form onsubmit="return false;">
+          <input type="email" placeholder="you@email.com" />
+          <button class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright">© 2026 BarkCrave, Inc. All rights reserved.</p>
   </footer>
 
   <script src="app.js"></script>
