@@ -1,0 +1,22 @@
+{
+  "name": "barkcrave",
+  "version": "1.0.0",
+  "description": "E-commerce demo app for BarkCrave, an all-natural dog treat store",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "dog-treats",
+    "ecommerce",
+    "express",
+    "demo"
+  ],
+  "author": "BarkCrave",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

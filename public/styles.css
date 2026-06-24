@@ -1,0 +1,59 @@
+:root {
+  --bark-brown: #5a3825;
+  --bark-cream: #faf3e7;
+  --bark-accent: #e08e45;
+  --bark-text: #2c2420;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: var(--bark-cream);
+  color: var(--bark-text);
+}
+
+.hero {
+  background: var(--bark-brown);
+  color: var(--bark-cream);
+  text-align: center;
+  padding: 48px 16px;
+}
+
+.hero h1 { margin: 0 0 8px; font-size: 2.5rem; }
+.hero p { margin: 0; opacity: 0.9; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+h2 { color: var(--bark-brown); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 { margin: 0 0 6px; color: var(--bark-brown); }
+.card .flavor { color: var(--bark-accent); font-weight: 600; font-size: 0.85rem; }
+.card .price { font-size: 1.25rem; font-weight: 700; margin: 10px 0; }
+.card .desc { font-size: 0.9rem; line-height: 1.4; }
+.card .out { color: #b00020; font-weight: 600; font-size: 0.85rem; }
+
+footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 0.85rem;
+  color: var(--bark-brown);
+}

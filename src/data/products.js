@@ -1,0 +1,70 @@
+// In-memory product catalog for BarkCrave.
+// In a real app this would come from a database; here it's a simple array.
+
+const products = [
+  {
+    id: 'pb-001',
+    name: 'Peanut Butter Pupcakes',
+    flavor: 'Peanut Butter',
+    priceCents: 1299,
+    sizeOz: 8,
+    grainFree: true,
+    tags: ['bestseller', 'soft', 'training'],
+    description: 'Soft-baked peanut butter bites made with human-grade ingredients.',
+    stock: 142
+  },
+  {
+    id: 'pb-002',
+    name: 'Salmon Crunch Bones',
+    flavor: 'Salmon',
+    priceCents: 1499,
+    sizeOz: 10,
+    grainFree: true,
+    tags: ['omega-3', 'crunchy', 'skin-and-coat'],
+    description: 'Crunchy salmon-based bones rich in omega-3 for a shiny coat.',
+    stock: 87
+  },
+  {
+    id: 'pb-003',
+    name: 'Sweet Potato Chews',
+    flavor: 'Sweet Potato',
+    priceCents: 999,
+    sizeOz: 6,
+    grainFree: true,
+    tags: ['single-ingredient', 'chewy', 'vegan'],
+    description: 'A single-ingredient dehydrated sweet potato chew. Nothing else.',
+    stock: 210
+  },
+  {
+    id: 'pb-004',
+    name: 'Chicken & Pumpkin Biscuits',
+    flavor: 'Chicken',
+    priceCents: 1199,
+    sizeOz: 12,
+    grainFree: false,
+    tags: ['bestseller', 'crunchy', 'digestion'],
+    description: 'Oven-baked biscuits with free-range chicken and pumpkin for gentle digestion.',
+    stock: 64
+  },
+  {
+    id: 'pb-005',
+    name: 'Blueberry Yogurt Drops',
+    flavor: 'Blueberry',
+    priceCents: 899,
+    sizeOz: 5,
+    grainFree: true,
+    tags: ['frozen', 'soft', 'antioxidant'],
+    description: 'Frozen yogurt drops packed with antioxidant-rich blueberries.',
+    stock: 0
+  }
+];
+
+function getAllProducts() {
+  return products;
+}
+
+function getProductById(id) {
+  return products.find((p) => p.id === id);
+}
+
+module.exports = { products, getAllProducts, getProductById };
